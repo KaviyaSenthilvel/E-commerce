@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Blue Login</title>
+    <!-- Use Poppins for a modern, clean look (as implied by the provided CSS) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary-sky: #0EA5E9; /* Sky 500 */
+            --primary-light: #b2daeb;
+            --dark-sky: #0284C7; /* Sky 700 */
+            --deep-ocean: #0C4A6E; /* Deep Blue Text */
+            --soft-sky-bg: #F0F9FF; /* Sky 50 (Very light background) */
+            --white: #ffffff;
+            --text-dark: var(--deep-ocean);
+            --text-light: #475569; /* Slate 600 */
+            --gradient-sky: linear-gradient(135deg, #38BDF8 0%, #0EA5E9 100%);
+            --card-shadow: 0 20px 50px -12px rgba(14, 165, 233, 0.3);
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Poppins', sans-serif; 
+        }
+        
+        body { 
+            background-color: var(--soft-sky-bg);
+            /* Injecting the subtle wave SVG background */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='2' stroke-opacity='0.1' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,160C960,139,1056,149,1152,160C1248,171,1344,181,1392,186.7L1440,192'/%3E%3Cpath fill='none' stroke='%230284C7' stroke-width='2' stroke-opacity='0.1' d='M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,117.3C960,107,1056,149,1152,165.3C1248,181,1344,171,1392,165.3L1440,160'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,220L1440,120'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,120L1440,220'/%3E%3C/svg%3E");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--text-dark); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden; 
+        }
+
+        /* Keyframes for Card Entry Animation */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.9) translateY(20px);
+                filter: blur(5px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+                filter: blur(0);
+            }
+        }
+
+        /* Keyframes for Input Focus Glow (Updated to Sky Blue) */
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(14, 165, 233, 0.4); }
+            50% { box-shadow: 0 0 15px rgba(14, 165, 233, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(14, 165, 233, 0.4); }
+        }
+        
+        /* Keyframes for Background Floating Spheres */
+        @keyframes float1 {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+        @keyframes float2 {
+            0% { transform: translateX(0px) scale(1); }
+            50% { transform: translateX(40px) scale(1.1); }
+            100% { transform: translateX(0px) scale(1); }
+        }
+
+        /* Custom styling for the outer container and card (Glassmorphism adjusted for light theme) */
+        .out {
+            max-width: 400px;
+            width: 90%;
+            /* Lighter glass effect */
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 1.5rem; /* Slightly more rounded */
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            padding: 2.5rem;
+            box-shadow: var(--card-shadow);
+            animation: fadeInScale 1s ease-out forwards;
+        }
+
+        .in {
+            color: var(--text-dark); /* Dark text for contrast */
+            text-align: center;
+        }
+
+        .in h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            color: var(--deep-ocean);
+        }
+
+        .in p {
+            font-size: 0.95rem;
+            color: var(--text-light); 
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .form input {
+            /* Input styling for light glass background */
+            background: rgba(14, 165, 233, 0.05); 
+            border: 1px solid rgba(14, 165, 233, 0.3);
+            padding: 1rem 1.25rem;
+            border-radius: 0.75rem; /* Rounded */
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .form input::placeholder {
+            color: var(--text-light); 
+            opacity: 0.6;
+        }
+        
+        /* Animation on focus */
+        .form input:focus {
+            outline: none;
+            background: rgba(14, 165, 233, 0.1);
+            border-color: var(--primary-sky);
+            animation: glow 1.5s infinite alternate;
+        }
+
+        .form button {
+            background: var(--gradient-sky); /* Use gradient for button */
+            color: var(--white);
+            padding: 1rem 1.25rem;
+            border: none;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px -5px rgba(14, 165, 233, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px -5px rgba(14, 165, 233, 0.7);
+        }
+
+        /* Background Animated Spheres (Purely Decorative) */
+        .sphere {
+            position: absolute;
+            border-radius: 50%;
+            /* Adjusted for light, subtle effect */
+            background: rgba(14, 165, 233, 0.1); 
+            z-index: -1;
+            filter: blur(80px); /* More blur */
+            opacity: 0.8;
+        }
+
+        .sphere.one {
+            width: 180px;
+            height: 180px;
+            top: 15%;
+            left: 8%;
+            animation: float1 15s ease-in-out infinite;
+        }
+
+        .sphere.two {
+            width: 250px;
+            height: 250px;
+            bottom: 10%;
+            right: 15%;
+            animation: float2 18s ease-in-out infinite reverse; /* Reverse float2 for variety */
+            background: rgba(2, 132, 199, 0.1); /* Slightly darker shade */
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 640px) {
+            .out {
+                padding: 2rem;
+            }
+            .in h2 {
+                font-size: 1.8rem;
+            }
+            .form input, .form button {
+                padding: 0.75rem;
+            }
+        }
+    
+    </style>
+</head>
+<body>
+     <!-- Decorative Animated Background Spheres -->
+    <div class="sphere one"></div>
+    <div class="sphere two"></div>
+
+    <!-- The Login Card Structure -->
+    <div class="out">
+        <div class="in">
+            <h2>Login</h2>
+            <p>Access your personal dashboard and sky-high data services.</p>
+            <div class="form">
+                <input type="email" placeholder="email address">
+                <input type="password" placeholder="secure password">
+                <button>Sign In</button>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

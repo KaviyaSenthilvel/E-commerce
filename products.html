@@ -1,0 +1,1876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmTrue Naturals - Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* --- 1. THEME VARIABLES --- */
+        :root {
+            --primary-sky: #0EA5E9;
+            --primary-light: #b2daeb;
+            --dark-sky: #0284C7;
+            --deep-ocean: #0C4A6E;
+            --soft-sky-bg: #F0F9FF;
+            --white: #ffffff;
+            --text-dark: #1e293b;
+            --text-light: #475569;
+            --gradient-sky: linear-gradient(135deg, #38BDF8 0%, #0EA5E9 100%);
+            --card-shadow: 0 20px 50px -12px rgba(14, 165, 233, 0.15);
+            --badge-green: #84cc16; 
+            --heart-red: #ef4444;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", serif; scroll-behavior: smooth; }
+
+        body { 
+            background-color: #f0f9ff;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='2' stroke-opacity='0.1' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,160C960,139,1056,149,1152,160C1248,171,1344,181,1392,186.7L1440,192'/%3E%3Cpath fill='none' stroke='%230284C7' stroke-width='2' stroke-opacity='0.1' d='M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,117.3C960,107,1056,149,1152,165.3C1248,181,1344,171,1392,165.3L1440,160'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,220L1440,120'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,120L1440,220'/%3E%3C/svg%3E");
+            background-size: cover; background-position: center; background-attachment: fixed;
+            color: var(--text-dark); overflow-x: hidden; line-height: 1.7; 
+        }
+:root {
+    --primary-sky: #0EA5E9;
+    --primary-light: #b2daeb;
+    --dark-sky: #0284C7;
+    --deep-ocean: #0C4A6E;
+    --soft-sky-bg: #F0F9FF;
+    --white: #ffffff;
+    --text-dark: #0C4A6E; /* Changed to deep-ocean for general text in light sections */
+    --text-light:#0C4A6E;
+    --gradient-sky: linear-gradient(135deg, #38BDF8 0%, #0EA5E9 100%);
+    --card-shadow: 0 20px 50px -12px rgba(14, 165, 233, 0.15);
+    --wave-blue-1: #38BDF8;
+    --wave-blue-2: #0EA5E9;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: "Poppins", sans-serif; 
+}
+
+body { 
+    background-color: var(--soft-sky-bg);
+    /* Using the SVG background pattern from the model */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='2' stroke-opacity='0.1' d='M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,160C960,139,1056,149,1152,160C1248,171,1344,181,1392,186.7L1440,192'/%3E%3Cpath fill='none' stroke='%230284C7' stroke-width='2' stroke-opacity='0.1' d='M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,117.3C960,107,1056,149,1152,165.3C1248,181,1344,171,1392,165.3L1440,160'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,220L1440,120'/%3E%3Cpath fill='none' stroke='%230EA5E9' stroke-width='1' stroke-opacity='0.05' d='M0,120L1440,220'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text-dark); 
+    overflow-x: hidden; 
+    line-height: 1.7; 
+}
+
+h1, h2, h3, h4 { color: var(--deep-ocean); font-weight: 700; line-height: 1.2; }
+p { color: var(--text-light); margin-bottom: 1rem; font-size: 1.05rem; }
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+img { max-width: 100%; display: block; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 25px; position: relative; z-index: 2; }
+.section-padding { padding: 80px 0; overflow: hidden; }
+
+/* --- ANIMATIONS --- */
+.anim-fade-up { opacity: 0; transform: translateY(40px); transition: opacity 1s ease, transform 1s ease; }
+.anim-fade-up.active { opacity: 1; transform: translateY(0); }
+.anim-slide-left { opacity: 0; transform: translateX(-100px); transition: all 1s ease-out; }
+.anim-slide-left.active { opacity: 1; transform: translateX(0); }
+.anim-slide-right { opacity: 0; transform: translateX(100px); transition: all 1s ease-out; }
+.anim-slide-right.active { opacity: 1; transform: translateX(0); }
+.anim-zoom-in { opacity: 0; transform: scale(0.8); transition: all 0.8s ease; }
+.anim-zoom-in.active { opacity: 1; transform: scale(1); }
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+.delay-400 { transition-delay: 0.4s; }
+.delay-500 { transition-delay: 0.5s; }
+.delay-600 { transition-delay: 0.6s; }
+.delay-700 { transition-delay: 0.7s; }
+.delay-800 { transition-delay: 0.8s; }
+
+/* --- NAVIGATION & BANNER STYLES (UPDATED) --- */
+/* Updated Header Background to match the main banner color for a seamless look */
+.header { 
+    background-color: var(--primary-sky); /* Changed from white */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Increased shadow for dark background */
+    padding: 15px 40px; 
+    position: fixed; 
+    top: 0; 
+    z-index: 100; 
+    display: flex; 
+    justify-content: space-between; 
+    width: 100vw;
+    align-items: center; 
+}
+.header .logo img { 
+    height: 40px; 
+    width: auto;
+    /* Added your desired logo size in the existing rule */
+    height: 55px; 
+    width: 55px;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+    transform: scale(1);
+}
+.header .logo img:hover{
+    transform: scale(1.5);
+}
+
+/* Navigation links color update for dark header */
+.header .path a { 
+    color: var(--white); /* Changed to white */
+    font-weight: 500; 
+    margin: 0 15px; 
+    padding: 5px 0; 
+    position: relative; 
+}
+.header .path a:hover { color: var(--primary-light); } /* Hover color change */
+
+.header .path a:hover::after { width: 100%; }
+.navi-link.active {
+    color: white;   /* Blue */
+    font-weight: 600;
+    border-bottom: 2px solid white; 
+}
+
+.header .login button { 
+    background: var(--white); /* Changed to white for high contrast */
+    color: var(--primary-sky); /* Changed to primary-sky for high contrast */
+    padding: 10px 25px; 
+    border: none; 
+    border-radius: 50px; 
+    font-weight: 600; 
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.4); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    cursor: pointer; 
+}
+.header .login button:hover { 
+    transform: translateY(-2px);
+     box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.5);
+     background-color: #49addf;
+     color: white;
+    }
+
+    .mobile-menu{
+        display:none;
+    }
+
+  /* =========================================
+   MOBILE RESPONSIVE NAVBAR (NO HTML CHANGE)
+   ========================================= */
+
+/* Hide menu & login buttons in mobile screens */
+@media (max-width: 768px) {
+
+    /* Hide existing desktop menu */
+    .path {
+        display: none !important;
+    }
+
+    /* Hide existing login button */
+    .login {
+        display: none !important;
+    }
+
+    /* Create space for hamburger */
+    .header {
+        padding: 15px 20px !important;
+    }
+
+    /* HAMBURGER BUTTON */
+    .header::after {
+        content: "☰";
+        font-size: 30px;
+        color: white;
+        cursor: pointer;
+        position: absolute;
+        right: 25px;
+        top: 14px;
+        font-weight: bold;
+    }
+
+    /* MOBILE DROPDOWN MENU */
+    .mobile-menu {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--primary-sky);
+        padding: 20px 0;
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        z-index: 999;
+    }
+
+    .mobile-menu a {
+        color: white;
+        font-size: 18px;
+        padding: 12px 0;
+        display: block;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .mobile-menu a:hover {
+        color: var(--primary-light);
+    }
+}
+        /* --- ANIMATIONS --- */
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-15px); } 100% { transform: translateY(0px); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes bounceInDown { 0% { opacity: 0; transform: translateY(-200px); } 60% { opacity: 1; transform: translateY(25px); } 75% { transform: translateY(-10px); } 90% { transform: translateY(5px); } 100% { opacity: 1; transform: translateY(0); } }
+        @keyframes popHeart { 0% { transform: scale(1); } 50% { transform: scale(1.4); } 100% { transform: scale(1); } }
+        @keyframes btnPulse { 0% { transform: scale(1); } 50% { transform: scale(0.95); background-color: var(--badge-green); color: white; } 100% { transform: scale(1); } }
+
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* --- FLOATING ACTIONS --- */
+        .floating-actions { position: fixed; bottom: 30px; right: 30px; z-index: 2900; display: flex; flex-direction: column; gap: 15px; }
+        .fab-btn { background: var(--deep-ocean); border: none; width: 60px; height: 60px; border-radius: 50%; box-shadow: 0 10px 25px rgba(12, 74, 110, 0.3); color: white; font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: 0.3s; position: relative; }
+        .fab-btn:hover { transform: scale(1.1); background: var(--primary-sky); }
+        .fab-badge { position: absolute; top: 0; right: 0; background: var(--heart-red); color: white; font-size: 0.75rem; font-weight: 700; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid white; }
+
+        /* --- HEADER HERO --- */
+        .shop-header { text-align: center; padding: 4rem 1rem 2rem; position: relative; overflow: hidden; }
+        .shop-header h1 { font-size: 3.5rem; color: var(--deep-ocean); font-weight: 800; margin-bottom: 10px; position: relative; z-index: 2; text-shadow: 2px 2px 0px rgba(255,255,255,0.5); opacity: 0; animation: bounceInDown 1.5s ease-out forwards; }
+        .shop-header p { color: var(--text-light); font-size: 1.2rem; position: relative; z-index: 2; opacity: 0; animation: fadeInUp 1.5s 0.5s forwards; }
+        .bubble { position: absolute; border-radius: 50%; background: rgba(14, 165, 233, 0.15); animation: float 6s infinite ease-in-out; z-index: 1; }
+        .b1 { width: 100px; height: 100px; top: 10%; left: 10%; }
+        .b2 { width: 140px; height: 140px; top: 30%; right: 15%; animation-delay: 2s; background: rgba(132, 204, 22, 0.1); }
+
+        /* --- SEARCH & SIDEBAR --- */
+        .search-wrapper { max-width: 700px; margin: 0 auto 50px; padding: 0 20px; position: relative; z-index: 10; }
+        .search-box { display: flex; background: white; border-radius: 50px; padding: 5px; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.15); border: 1px solid var(--primary-light); }
+        .search-input { flex: 1; border: none; padding: 15px 25px; border-radius: 50px; outline: none; font-size: 1rem; }
+        .search-btn { background: var(--deep-ocean); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; transition: 0.3s; }
+        .search-btn:hover { background: var(--primary-sky);  }
+
+        .shop-container { margin: 0 auto; padding: 0 20px 60px; display: grid; grid-template-columns: 280px 1fr; gap: 40px; }
+        .sidebar { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); padding: 25px; border-radius: 15px; border: 1px solid var(--primary-light); height: fit-content; position: sticky; top: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        .widget-title { font-size: 1rem; font-weight: 700; color: var(--deep-ocean); margin-bottom: 15px; border-bottom: 2px solid var(--primary-light); padding-bottom: 8px; }
+        .cat-list { list-style: none; margin-bottom: 25px; }
+        .cat-list li { margin-bottom: 10px; }
+        .cat-list label { display: flex; align-items: center; cursor: pointer; color: var(--text-light); transition: 0.2s; font-size: 0.95rem; }
+        .cat-list label:hover { color: var(--primary-sky); transform: translateX(5px); }
+        .cat-list input { margin-right: 10px; accent-color: var(--primary-sky); width: 16px; height: 16px; }
+        .price-slider { width: 100%; accent-color: var(--primary-sky); margin: 10px 0; }
+        .price-values { display: flex; justify-content: space-between; font-weight: 600; color: var(--deep-ocean); font-size: 0.9rem; }
+        .clear-btn { width: 100%; padding: 8px; border: 1px solid var(--deep-ocean); background: transparent; color: var(--deep-ocean); border-radius: 20px; cursor: pointer; margin-top: 10px; font-size: 0.8rem; display: none; }
+        .clear-btn:hover { background: var(--deep-ocean); color: white; }
+        
+        .sidebar-carousel-wrapper { position: relative; width: 100%; height: 300px; overflow: hidden; background: white; border-radius: 10px; border: 1px solid var(--soft-sky-bg); }
+        .sb-track { display: flex; transition: transform 0.5s ease-in-out; height: 100%; }
+        .sb-slide { min-width: 100%; padding: 20px; display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: center; }
+        .sb-img { width: 100px; height: 100px; border-radius: 10px; object-fit: cover; margin-bottom: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        /* --- PRODUCTS --- */
+        .products-topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; padding: 15px; background: rgba(255,255,255,0.6); border-radius: 12px; border: 1px solid var(--primary-light); }
+        .sort-select { padding: 8px 15px; border-radius: 20px; border: 1px solid var(--primary-light); background: white; color: var(--text-light); outline: none; cursor: pointer; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 30px; min-height: 400px; }
+
+        .product-card { background: var(--white); border-radius: 20px; overflow: hidden; box-shadow: var(--card-shadow); transition: all 0.4s ease; position: relative; border: 1px solid rgba(255,255,255,0.5); display: flex; flex-direction: column; animation: fadeInUp 0.6s ease forwards; opacity: 0; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 25px 60px -10px rgba(14, 165, 233, 0.25); }
+        .badge { position: absolute; top: 15px; left: 15px; background: var(--badge-green); color: white; padding: 4px 12px; font-size: 0.75rem; font-weight: 600; border-radius: 20px; z-index: 2; }
+        .fav-btn { position: absolute; top: 15px; right: 15px; z-index: 5; background: white; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: 0.3s; border: none; font-size: 1.1rem; color: #ccc; }
+        .fav-btn:hover { transform: scale(1.1); }
+        .fav-btn.active { color: var(--heart-red); animation: popHeart 0.4s ease; }
+
+        .product-img-wrapper { height: 250px; background: var(--soft-sky-bg); display: flex; justify-content: center; align-items: center; overflow: hidden; position: relative; }
+        .product-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+        .product-card:hover .product-img { transform: scale(1.1); filter: brightness(0.9); }
+        .hover-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(12, 74, 110, 0.4); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; z-index: 3; }
+        .product-card:hover .hover-overlay { opacity: 1; }
+        .view-details-btn { padding: 12px 25px; background: white; color: var(--deep-ocean); border: none; border-radius: 30px; font-weight: 600; cursor: pointer; transform: translateY(20px); transition: transform 0.3s ease, background 0.2s; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .product-card:hover .view-details-btn { transform: translateY(0); }
+        .view-details-btn:hover { background: var(--primary-sky); color: white; }
+
+        .card-body { padding: 20px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; }
+        .category-name { color: var(--primary-sky); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; margin-bottom: 5px; }
+        .product-title { font-size: 1.1rem; color: var(--deep-ocean); font-weight: 700; margin-bottom: 10px; }
+        .price-box { margin-top: auto; margin-bottom: 10px; font-weight: 700; color: var(--text-dark); font-size: 1.2rem; }
+
+        .qty-wrapper { display: flex; align-items: center; justify-content: center; gap: 15px; margin-top: 15px; margin-bottom: 8px; }
+        .qty-btn { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--primary-light); background: white; color: var(--deep-ocean); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: 0.2s; font-size: 1rem; }
+        .qty-btn:hover { background: var(--primary-sky); color: white; border-color: var(--primary-sky); }
+        .qty-val { font-weight: 700; color: var(--deep-ocean); width: 20px; text-align: center; }
+
+        .add-cart-btn { width: 100%; padding: 12px; border-radius: 30px; border: none; background: var(--soft-sky-bg); color: var(--deep-ocean); font-weight: 600; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.9rem; }
+        .add-cart-btn:hover { background: var(--gradient-sky); color: white; }
+        .add-cart-btn.clicked { animation: btnPulse 0.4s ease; }
+
+        /* --- INGREDIENTS & FEEDBACK --- */
+        .ingredients-section { margin: 80px 0; text-align: center; padding: 0 20px; }
+        .ing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; max-width: 1200px; margin: 40px auto; }
+        .ing-card { background: white; padding: 30px; border-radius: 20px; border: 1px solid var(--primary-light); position: relative; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; z-index: 1; }
+        .ing-card::before { content: ''; position: absolute; top: 100%; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, #0EA5E9, #38BDF8); transition: top 0.5s cubic-bezier(0.4, 0, 0.2, 1); z-index: -1; border-radius: 50% 50% 0 0; transform: scaleX(1.5); }
+        .ing-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(14, 165, 233, 0.25); border-color: transparent; }
+        .ing-card:hover::before { top: 0%; border-radius: 0; }
+        .ing-title { font-size: 1.1rem; color: var(--deep-ocean); margin-bottom: 5px; font-weight: 600; transition: 0.3s; }
+        .ing-card:hover .ing-title { color: white; }
+        .ing-desc { font-size: 0.9rem; color: var(--text-light); transition: 0.3s; }
+        .ing-card:hover .ing-desc { color: rgba(255,255,255,0.9); }
+        .ing-icon { font-size: 2.5rem; color: var(--primary-sky); margin-bottom: 15px; display: inline-block; transition: 0.3s; }
+        .ing-card:hover .ing-icon { color: white; transform: rotateY(180deg); }
+
+        /* feedback-section */
+.feedback-section { 
+    background: var(--deep-ocean); 
+    color: white; 
+    padding: 80px 20px; 
+    text-align: center; 
+    margin-top: 60px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.feedback-container { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    overflow: hidden; 
+    position: relative;
+}
+
+.feedback-track { 
+    display: flex; 
+    transition: transform 0.6s ease-in-out; 
+}
+
+.feedback-item { 
+    min-width: 100%; 
+    padding: 30px 40px; 
+    box-sizing: border-box;
+}
+
+.feedback-text { 
+    font-size: 1.2rem; 
+    font-style: italic; 
+    margin-bottom: 20px; 
+    line-height: 1.6; 
+    position: relative;
+    padding: 0 20px;
+}
+
+.feedback-text:before {
+    content: '"';
+    font-size: 3rem;
+    color: var(--primary-light);
+    position: absolute;
+    left: -10px;
+    top: -15px;
+    opacity: 0.5;
+}
+
+.feedback-user { 
+    font-weight: 700; 
+    color: var(--primary-light); 
+    margin-top: 15px;
+}
+
+.feedback-stars { 
+    color: #FBBF24; 
+    margin-bottom: 15px; 
+    font-size: 1.3rem;
+}
+
+/* Carousel Navigation Buttons */
+.carousel-prev, .carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.carousel-prev:hover, .carousel-next:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-prev {
+    left: 20px;
+}
+
+.carousel-next {
+    right: 20px;
+}
+
+/* Carousel Dots */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: var(--primary-light);
+    transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .feedback-section {
+        padding: 60px 15px;
+    }
+    
+    .feedback-item {
+        padding: 20px;
+    }
+    
+    .carousel-prev, .carousel-next {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .carousel-prev {
+        left: 10px;
+    }
+    
+    .carousel-next {
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .feedback-text {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+    
+    .feedback-stars {
+        font-size: 1.1rem;
+    }
+}
+
+        /* --- MODAL & DRAWER --- */
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(12, 74, 110, 0.6); backdrop-filter: blur(5px); display: flex; justify-content: center; align-items: center; z-index: 2000; opacity: 0; visibility: hidden; transition: 0.3s; }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+        .modal-card { background: white; width: 90%; max-width: 800px; border-radius: 20px; padding: 0; box-shadow: 0 25px 50px rgba(0,0,0,0.2); transform: translateY(20px); transition: 0.3s; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; max-height: 90vh; overflow-y: auto; }
+        .modal-overlay.active .modal-card { transform: translateY(0); }
+        .modal-img { width: 100%; height: 100%; object-fit: cover; min-height: 300px; }
+        .modal-content { padding: 40px; position: relative; display: flex; flex-direction: column; }
+        .close-modal { position: absolute; top: 15px; right: 20px; font-size: 2rem; cursor: pointer; color: var(--text-light); transition: 0.2s; line-height: 1; }
+        .close-modal:hover { color: var(--deep-ocean); }
+        .modal-cat { color: var(--primary-sky); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; }
+        .modal-title { font-size: 2rem; color: var(--deep-ocean); margin: 10px 0; line-height: 1.2; }
+        .modal-desc { color: var(--text-light); margin-bottom: 20px; font-size: 1rem; }
+        .modal-details-list { margin-bottom: 25px; }
+        .modal-details-list h4 { font-size: 1rem; color: var(--deep-ocean); margin-bottom: 5px; }
+        .modal-details-list ul { padding-left: 20px; color: var(--text-light); font-size: 0.9rem; }
+        .modal-price { font-size: 1.8rem; color: var(--deep-ocean); font-weight: 800; margin-top: auto; }
+
+        .drawer-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 2500; opacity: 0; visibility: hidden; transition: 0.3s; }
+        .drawer-overlay.open { opacity: 1; visibility: visible; }
+        .drawer { position: fixed; top: 0; right: -400px; width: 350px; height: 100%; background: white; z-index: 2600; padding: 20px; box-shadow: -5px 0 30px rgba(0,0,0,0.1); transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column; }
+        .drawer.open { right: 0; }
+        .drawer-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--primary-light); padding-bottom: 15px; margin-bottom: 15px; }
+        .drawer-title { font-size: 1.5rem; font-weight: 700; color: var(--deep-ocean); }
+        .drawer-close { font-size: 1.5rem; cursor: pointer; color: var(--text-light); }
+        .drawer-items { flex: 1; overflow-y: auto; }
+        .d-item { display: flex; gap: 15px; margin-bottom: 15px; border-bottom: 1px solid #f1f1f1; padding-bottom: 15px; }
+        .d-img { width: 70px; height: 70px; border-radius: 10px; object-fit: cover; }
+        .d-info { flex: 1; }
+        .d-name { font-weight: 600; font-size: 0.9rem; color: var(--deep-ocean); }
+        .d-price { color: var(--primary-sky); font-weight: 500; font-size: 0.9rem; }
+        .d-remove { color: var(--heart-red); font-size: 0.8rem; cursor: pointer; margin-top: 5px; display: inline-block; }
+        .d-remove:hover { text-decoration: underline; }
+        .empty-msg { text-align: center; color: var(--text-light); margin-top: 50px; }
+
+        .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--deep-ocean); color: white; padding: 12px 30px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); display: flex; align-items: center; gap: 10px; z-index: 3000; transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .toast.show { transform: translateX(-50%) translateY(0); }
+        .toast i { color: var(--badge-green); }
+
+        @media (max-width: 992px) { 
+            .shop-container { 
+                grid-template-columns: 1fr; }
+                 .sidebar { display: none; } 
+                 .shop-header h1 { font-size: 2.5rem; } 
+                }
+        @media (max-width: 768px) {
+             .modal-card { grid-template-columns: 1fr; } 
+             .modal-img { height: 200px; } 
+             .drawer { width: 85%; }
+             }
+  
+/* footer */
+
+
+
+  :root {
+            --deep-ocean: #001f4c; /* Very Dark Blue for Background */
+            --primary-sky: #4299e1; /* Bright Blue for Accents */
+            --white: #ffffff;
+            --light-grey: #e2e8f0; /* Off-white for body text */
+        }
+
+        /* --- Scroll Reveal Keyframes (Applied to all content) --- */
+        @keyframes bounce-in {
+            0% { opacity: 0; transform: translateY(40px) scale(0.9); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* --- FOOTER CONTAINER STYLES (Fixed Dimensions & Background) --- */
+        footer {
+            /* User Requirements: Fixed size and full width */
+            height: 450px; 
+            width: 100vw; 
+            background-color: var(--deep-ocean); 
+            color: var(--white); 
+            position: relative;
+            overflow: hidden;
+            
+            /* Center the content vertically within the fixed height */
+            display: flex;
+            align-items: center; 
+            justify-content: center;
+            padding: 0; /* Remove default padding */
+        }
+
+        /* Content Wrapper for internal padding/margins */
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            padding: 40px 0;
+            margin: 0 auto;
+        }
+
+        /* --- Animation Base Classes --- */
+        /* Base styles for scroll-reveal elements (initial hidden state) */
+        [class*="anim-"] {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                        transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        /* Active state (when element is in view) */
+        [class*="anim-"].active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Delay utility classes (used in HTML) */
+        .delay-100 { transition-delay: 0.1s; }
+        .delay-200 { transition-delay: 0.2s; }
+        .delay-300 { transition-delay: 0.3s; }
+        .delay-400 { transition-delay: 0.4s; }
+
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-col {
+            min-width: 220px; 
+        }
+
+        /* --- Image/Logo Specific Animation --- */
+        .footer-logo-img {
+            max-width: 150px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: brightness(0) invert(1); 
+            /* Added hover animation */
+            transition: transform 0.4s ease-in-out;
+        }
+        .footer-logo-img:hover {
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        .footer-desc {
+            color: var(--light-grey); 
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 0; 
+        }
+
+        /* Headings */
+        .footer-col h4 {
+            color: var(--primary-sky); /* Blue for column headings */
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        /* Underline effect for headings */
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 30px;
+            height: 3px;
+            background-color: var(--primary-sky);
+            border-radius: 2px;
+        }
+
+        /* Links - Added subtle fade transition for all text */
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--light-grey); 
+            font-size: 0.95rem;
+            transition: color 0.3s, padding-left 0.3s, letter-spacing 0.3s; /* Enhanced transition */
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: var(--white); 
+            padding-left: 5px; 
+            letter-spacing: 0.5px; /* Subtle spread effect on hover */
+        }
+
+        /* Address column */
+        .footer-address p {
+            color: var(--light-grey);
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-address strong {
+            color: var(--white);
+        }
+
+        /* --- Social Icons (Existing Animation is great, just updated colors) --- */
+        .footer-socials {
+            margin-top: 25px;
+            display: flex;
+            gap: 30px;
+        }
+
+         .social-icon {
+            width: 37px;
+            height: 35px;
+            background: rgba(255, 255, 255, 0.15); /* Slightly brighter background */
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            text-decoration: none;
+            align-items: center;
+            font-size: 1.1rem;
+            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        #fb:hover {
+            background: var(--primary-sky); 
+            transform: scale(1.2) rotate(360deg); /* More pronounced spin/scale */
+            box-shadow: 0 0 20px var(--primary-sky);
+        }
+         #x:hover {
+            background: black; 
+            transform: scale(1.2) rotate(360deg); /* More pronounced spin/scale */
+            box-shadow: 0 0 20px black;
+        }
+        #yt:hover{
+            background: red;
+            transform: scale(1.2) rotate(360deg);
+            box-shadow: 0 0 20px red;
+        }
+        #in:hover{
+            background: linear-gradient(#405DE6,#833AB4,#C13584,#E1306C,#FD1D1D);
+            transform: scale(1.2) rotate(360deg);
+            box-shadow: 0 0 20px crimson;
+        }
+        /* Footer Bottom */
+        .footer-bottom {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 20px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        .copyright {
+            margin: 0;
+            color: rgb(219, 214, 214);
+        }
+
+        /* Media Query for Mobile Responsiveness */
+        @media (max-width: 768px) {
+             /* Remove fixed height on mobile to allow content to flow */
+            footer {
+                height: auto; 
+                padding: 10px 0;
+            }
+            .footer-grid {
+                flex-direction: column;
+                gap: 30px;
+                text-align: left;
+            }
+
+            .footer-col {
+                min-width: 100%;
+                text-align: left;
+            }
+
+            .footer-col h4::after {
+                left: 5%;
+                transform: translateX(-50%);
+            }
+            
+            .footer-links {
+                text-align: left;
+            }
+            
+            .footer-links a:hover {
+                padding-left: 0; 
+                letter-spacing: normal;
+            }
+
+            .footer-logo-img {
+                /* margin: 0 auto 20px; */
+                text-align: left;
+            }
+
+            .footer-socials {
+                justify-content: left;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .payment-icons {
+                justify-content: center;
+            }
+        }
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS FIXES
+   ========================================== */
+
+/* Fix 1: Main container overflow */
+.shop-container {
+    margin: 0 auto;
+    padding: 0 15px 60px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+/* Fix 2: Mobile grid layout */
+@media (max-width: 992px) {
+    .shop-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 15px 40px;
+    }
+    
+    .sidebar {
+        display: none !important; /* Hide sidebar on mobile */
+    }
+    
+    .products-topbar {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+        padding: 15px;
+    }
+    
+    .sort-select {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
+
+/* Fix 3: Product grid on mobile */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: 1fr !important; /* Single column on very small screens */
+        gap: 15px;
+    }
+    
+    .product-card {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    
+    .shop-header h1 {
+        font-size: 2rem !important;
+        padding: 0 10px;
+    }
+    
+    .shop-header p {
+        font-size: 1rem;
+        padding: 0 15px;
+    }
+}
+
+/* Fix 4: Body overflow and width issues */
+body {
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.container {
+    max-width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+/* Fix 5: Modal responsiveness */
+@media (max-width: 768px) {
+    .modal-card {
+        width: 95% !important;
+        max-height: 80vh !important;
+        overflow-y: auto;
+    }
+    
+    .modal-content {
+        padding: 20px !important;
+    }
+    
+    .modal-title {
+        font-size: 1.5rem !important;
+    }
+}
+
+/* Fix 6: Search box on mobile */
+@media (max-width: 480px) {
+    .search-wrapper {
+        padding: 0 10px;
+        margin-bottom: 30px;
+    }
+    
+    .search-box {
+        flex-direction: column;
+        border-radius: 25px;
+        padding: 10px;
+    }
+    
+    .search-input {
+        border-radius: 20px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+    
+    .search-btn {
+        width: 100%;
+        border-radius: 25px;
+    }
+}
+
+/* Fix 7: Ingredients section */
+@media (max-width: 768px) {
+    .ing-grid {
+        grid-template-columns: 1fr !important;
+        padding: 0 15px;
+    }
+    
+    .ing-card {
+        margin-bottom: 20px;
+    }
+}
+
+/* Fix 8: Fix for header on mobile */
+@media (max-width: 768px) {
+    .header {
+        padding: 10px 15px !important;
+        flex-wrap: wrap;
+    }
+    
+    .logo img {
+        height: 40px !important;
+        width: 40px !important;
+    }
+}
+
+/* Fix 9: Prevent horizontal scrolling */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Fix 10: Ensure all images are responsive */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Fix 11: Padding adjustments for mobile */
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 40px 0 !important;
+    }
+    
+    .ingredients-section {
+        margin: 40px 0 !important;
+        padding: 0 15px !important;
+    }
+    
+    .feedback-section {
+        padding: 40px 15px !important;
+        margin-top: 40px !important;
+    }
+}
+
+/* Fix 12: Floating action buttons on mobile */
+@media (max-width: 768px) {
+    .floating-actions {
+        bottom: 20px;
+        right: 20px;
+        gap: 10px;
+    }
+    
+    .fab-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Fix 13: Toast notification on mobile */
+@media (max-width: 480px) {
+    .toast {
+        width: 90%;
+        text-align: center;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Fix 14: Product card hover effects disabled on mobile */
+@media (max-width: 768px) {
+    .product-card:hover {
+        transform: none !important;
+        box-shadow: var(--card-shadow) !important;
+    }
+    
+    .view-details-btn {
+        transform: translateY(0) !important;
+        opacity: 1 !important;
+    }
+}
+
+/* Fix 15: Footer mobile fixes */
+@media (max-width: 768px) {
+    footer {
+        height: auto !important;
+        padding: 40px 15px !important;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+    
+    .footer-col {
+        min-width: 100% !important;
+    }
+}
+/* EMERGENCY MOBILE FIX */
+@media (max-width: 768px) {
+    body, html {
+        width: 100% !important;
+        overflow-x: hidden !important;
+        position: relative !important;
+    }
+    
+    .container, .shop-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 15px !important;
+        box-sizing: border-box !important;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+    
+    .product-card {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .sidebar {
+        display: none !important;
+    }
+}
+  </style>
+</head>
+<body>
+   <!-- NAVIGATION BAR -->
+     <nav class="header">
+        <div class="logo">
+             <img src="./images/6116095548076002163-removebg-preview.png" alt="">
+            <span class="text-2xl font-extrabold text-var(--deep-ocean)"></span>
+        </div>
+        <div class="path hidden md:block">
+            <a href="./index.html" class="navi-link">Home</a>
+            <a href="./About.html" class="navi-link">Why AmTrue</a>
+            <a href="#" class="navi-link active">Products</a>
+            <a href="./contact.html" class="navi-link">Contact Us</a>
+        </div>
+        <div class="login">
+            <a href="./Login.html" target="_blank"><button class="shadow-lg">Login</button></a>
+        </div>
+
+        <div class="mobile-menu">
+    <a href="./index.html">Home</a>
+    <a href="./About.html">Why AmTrue</a>
+    <a href="#">Products</a>
+    <a href="./contact.html">Contact Us</a>
+    <a href="./Login.html" target="_blank">Login</a>
+</div>
+    </nav>
+   
+
+    <div id="mobile-overlay" onclick="toggleMobileMenu()"></div>
+
+    
+    <div class="floating-actions">
+        <button class="fab-btn" onclick="openDrawer('fav')">
+            <i class="fas fa-heart"></i>
+            <span class="fab-badge" id="favCount">0</span>
+        </button>
+        <button class="fab-btn" onclick="openDrawer('cart')">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="fab-badge" id="cartCount">0</span>
+        </button>
+    </div>
+
+    <header class="shop-header">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <h1>Nature's Touch</h1>
+        <p>Handmade Organic Soaps for Pure Freshness</p>
+    </header>
+
+    <div class="search-wrapper">
+        <div class="search-box">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search soaps, ingredients, scents...">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <div class="shop-container">
+        
+        <aside class="sidebar">
+            <div class="widget-title">Filter by Price</div>
+            <input type="range" min="0" max="2000" value="2000" class="price-slider" id="priceRange">
+            <div class="price-values"><span>₹0</span><span id="priceLabel">₹2000</span></div>
+            <button class="clear-btn" id="clearFiltersBtn" onclick="clearAllFilters()">Clear Filters</button>
+            <br>
+            <div class="widget-title">Categories</div>
+            <ul class="cat-list" id="categoryFilters">
+                <li><label><input type="checkbox" value="Bar Soaps" > Bar Soaps</label></li>
+                <li><label><input type="checkbox" value="Liquid Wash"> Liquid Wash</label></li>
+                <li><label><input type="checkbox" value="Scrubs"> Body Scrubs</label></li>
+                <li><label><input type="checkbox" value="Aromatherapy"> Aromatherapy</label></li>
+                <li><label><input type="checkbox" value="Bundles"> Gift Bundles</label></li>
+            </ul>
+            <br>
+            <div class="widget-title">Trending Now</div>
+            <div class="sidebar-carousel-wrapper">
+                <div class="sb-track" id="sidebarTrack"></div>
+            </div>
+        </aside>
+
+        <main>
+            <div class="products-topbar">
+                <div><span style="color:var(--text-light);">Showing: </span><strong id="resultCount">Loading...</strong></div>
+                <select class="sort-select" id="sortSelect">
+                    <option value="default">Sort by Popularity</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </main>
+    </div>
+
+    <section class="ingredients-section reveal">
+        <h2 style="color:var(--deep-ocean); font-size:2rem;">Pure Ingredients</h2>
+        <p style="color:var(--text-light);">We use only the finest elements from nature</p>
+        <div class="ing-grid">
+            <div class="ing-card"><i class="fas fa-leaf ing-icon"></i><div class="ing-title">Aloe Vera</div><div class="ing-desc">Soothes sensitive skin and provides deep hydration.</div></div>
+            <div class="ing-card"><i class="fas fa-mortar-pestle ing-icon"></i><div class="ing-title">Activated Charcoal</div><div class="ing-desc">Draws out impurities and toxins for a deep cleanse.</div></div>
+            <div class="ing-card"><i class="fas fa-spa ing-icon"></i><div class="ing-title">Lavender Oil</div><div class="ing-desc">Calms the mind and relaxes the body for better sleep.</div></div>
+            <div class="ing-card"><i class="fas fa-lemon ing-icon"></i><div class="ing-title">Citrus Extracts</div><div class="ing-desc">Brightens skin tone and provides a refreshing energy boost.</div></div>
+        </div>
+    </section>
+
+   <section class="feedback-section reveal">
+    <h2 style="color:white; margin-bottom:30px;">What Our Customers Say</h2>
+    <div class="feedback-container">
+        <div class="feedback-track" id="feedbackTrack"></div>
+        <!-- Carousel Navigation -->
+        <button class="carousel-prev" onclick="prevFeedback()">❮</button>
+        <button class="carousel-next" onclick="nextFeedback()">❯</button>
+        <!-- Dots Indicator -->
+        <div class="carousel-dots" id="feedbackDots"></div>
+    </div>
+</section>
+    
+    <!-- footer -->
+     
+<!-- NEW FOOTER START -->
+   <footer id="footer">
+    <div class="container">
+        <div class="footer-grid">
+            
+            <div class="footer-col" style="flex: 2;">
+                <img src="assets/image/logo.png" alt="AmTrue" class="footer-logo-img">
+                <p class="footer-desc">
+                    Let’s try together to be true to yourself and nature. Choose AmTrue’s natural soap-based care range for a refreshing and uplifting experience. Feel pure, confident, and cared for every day.
+                </p>
+            </div>
+
+            <div class="footer-col" style="flex: 1;">
+                <h4>Footer Menu</h4>
+                <ul class="footer-links">
+                    <li><a href="/Amtrue/index.html">Home</a></li>
+                    <li><a href="/Amtrue/products.html">Shop</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="/Amtrue/About.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Business With Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col" style="flex: 1;">
+                <h4>Useful Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                    <li><a href="/Amtrue/contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-address" style="flex: 1.5;">
+                <h4>Contact Us</h4>
+             <p><strong>Phone:</strong> <a href="tel:+919021747323" style="color: var(--light-grey); text-decoration: none;">
+            +919021747323
+        </a></p>
+                <p><strong>E-mail:</strong><a href="mailto:amtrue@india.com" style="color: var(--light-grey); text-decoration: none;">
+            amtrue@india.com
+        </a></p>  <p><strong>Address:</strong> 205, Jay Suryalok Society, Vaishno Devi Square, Wardhaman Nagar, Nagpur Maharashtra - 440008</p>
+                
+                <div class="footer-socials">
+                    <a href="" class="social-icon"  id="fb"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" id="x"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon" id="yt"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon"  id="in"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+              <a href="https://shanthiitsolution.com/" target="_blank">  <p class="copyright">© 2025 designed by SIT-solution</p></a>
+           
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-card">
+            <img src="" id="m-image" class="modal-img" alt="Product Image">
+            <div class="modal-content">
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+                <span class="modal-cat" id="m-category">Category</span>
+                <h2 class="modal-title" id="m-title">Product Title</h2>
+                <p class="modal-desc" id="m-desc">Detailed description goes here...</p>
+                <div class="modal-details-list"><h4>Key Benefits:</h4><ul id="m-benefits"></ul></div>
+                <div class="modal-details-list"><h4>How to use:</h4><p style="font-size:0.9rem; color:var(--text-light);" id="m-usage">Lather up and rinse.</p></div>
+                <div class="modal-price" id="m-price">₹000</div>
+                <div class="action-row" style="margin-top: 20px;"><button class="add-cart-btn" id="m-add-btn" style="font-size:1.1rem; padding: 15px;"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+    <div class="drawer" id="sideDrawer">
+        <div class="drawer-header"><div class="drawer-title" id="drawerTitle">Your Cart</div><div class="drawer-close" onclick="closeDrawer()">&times;</div></div>
+        <div class="drawer-items" id="drawerContent"></div>
+    </div>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toastMsg">Item added to cart</span></div>
+
+    <script>
+    /* ==========================================
+       CRITICAL FIX: GLOBAL MOBILE MENU FUNCTION
+       ========================================== */
+    // This makes the function available to header.html elements
+    window.toggleMobileMenu = function() {
+        const menu = document.getElementById('mobile-menu-container');
+        const overlay = document.getElementById('mobile-overlay');
+        
+        if (menu && overlay) {
+            menu.classList.toggle('open-menu');
+            overlay.classList.toggle('show-overlay');
+        } else {
+            console.warn("Mobile menu elements not found yet.");
+        }
+    };
+
+    /* --- 1. PRODUCT DATA --- */
+    const products = [
+        { id: 1, name: "Ocean Breeze Bar", category: "Bar Soaps", price: 299, image: "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500&q=80", badge: "-40%", details: { desc: "Dive into freshness with our Ocean Breeze Bar. Infused with sea salts.", benefits: ["Exfoliates dead skin", "Rich in marine minerals"], usage: "Rub gently on wet skin." } },
+        { id: 2, name: "Aloe Vera Gel Wash", category: "Liquid Wash", price: 349, image: "https://images.unsplash.com/photo-1547793548-7a0e7dfdb24f?w=500&q=80", badge: "New", details: { desc: "A gentle, non-drying liquid wash perfect for sensitive skin.", benefits: ["Soothing for sensitive skin", "Hypoallergenic"], usage: "Apply a small amount to hands." } },
+        { id: 3, name: "Honey & Oats Scrub", category: "Scrubs", price: 399, image: "https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=500&q=80", badge: "", details: { desc: "The ultimate nourishment combo. Rolled oats provide texture.", benefits: ["Natural exfoliation", "Antibacterial properties"], usage: "Massage in circular motions." } },
+        { id: 4, name: "Charcoal Detox", category: "Bar Soaps", price: 249, image: "assets/image/charcoal.webp", badge: "Best Seller", details: { desc: "Activated bamboo charcoal acts like a magnet to draw out dirt.", benefits: ["Deep pore cleansing", "Controls excess oil"], usage: "Use daily on face and body." } },
+        { id: 5, name: "Rose Petal Luxury", category: "Aromatherapy", price: 599, image: "assets/image/rose eptals.webp", badge: "", details: { desc: "Indulge in the romantic scent of wild roses.", benefits: ["Mood enhancer", "Anti-aging properties"], usage: "Perfect for a relaxing evening bath." } },
+        { id: 6, name: "Citrus Zest", category: "Liquid Wash", price: 199, image: "assets/image/citrus.jpg", badge: "", details: { desc: "Wake up your senses with a burst of lemon and orange.", benefits: ["Energizing scent", "Brightens dull skin"], usage: "Pump twice onto a loofah." } },
+        { id: 7, name: "Lavender Gift Box", category: "Bundles", price: 999, image: "assets/image/lavender.webp", badge: "Premium", details: { desc: "The perfect gift for relaxation. Includes Lavender soap.", benefits: ["Complete relaxation kit", "Beautifully packaged"], usage: "Use products individually." } },
+        { id: 8, name: "Coffee Body Scrub", category: "Scrubs", price: 450, image: "https://images.unsplash.com/photo-1567721913486-6585f069b332?w=500&q=80", badge: "", details: { desc: "Made with repurposed arabica coffee grounds.", benefits: ["Reduces cellulite appearance", "Stimulates circulation"], usage: "Apply on wet skin, massage vigorously." } },
+        { id: 9, name: "Tea Tree Oil Bar", category: "Bar Soaps", price: 289, image: "assets/image/teatree.webp", badge: "", details: { desc: "Medicinal and fresh. Tea tree oil is powerful.", benefits: ["Fights acne", "Antifungal"], usage: "Lather on affected areas." } },
+        { id: 10, name: "Jasmine Essence", category: "Aromatherapy", price: 649, image: "assets/image/jasmin.webp", badge: "New", details: { desc: "Captures the intoxicating fragrance of jasmine.", benefits: ["Relieves stress", "Hydrates dry skin"], usage: "Use during a warm shower." } },
+        { id: 11, name: "Family Care Pack", category: "Bundles", price: 1299, image: "assets/image/family-pack.jpg", badge: "Save 20%", details: { desc: "A mix of our best-selling gentle soaps.", benefits: ["Cost effective", "Variety of scents"], usage: "Stock up your bathroom cabinet." } },
+        { id: 12, name: "Goat Milk Gentle", category: "Bar Soaps", price: 320, image: "assets/image/milk-soap.webp", badge: "", details: { desc: "Rich in creamy goat milk, this soap is packed with vitamins.", benefits: ["Extremely moisturizing", "Gentle exfoliation"], usage: "Safe for face and body daily use." } }
+    ];
+
+    const reviews = [
+        { name: "Sarah J.", text: "The Lavender Mist is absolutely divine." },
+        { name: "Mike R.", text: "Fast delivery and the Charcoal soap cleared up my skin." },
+        { name: "Priya K.", text: "Best organic soap brand I have tried." },
+        { name: "David L.", text: "The coffee scrub is a game changer." }
+    ];
+
+    /* --- 2. STATE --- */
+    let favorites = JSON.parse(localStorage.getItem('amtrueFavorites')) || [];
+    // Change cart to store objects with quantities
+    let cart = JSON.parse(localStorage.getItem('amtrueCart')) || [];
+
+    /* --- 3. RENDER PRODUCTS --- */
+    const grid = document.getElementById('productGrid');
+    const searchInput = document.getElementById('searchInput');
+    const priceRange = document.getElementById('priceRange');
+    const priceLabel = document.getElementById('priceLabel');
+    const catInputs = document.querySelectorAll('#categoryFilters input');
+    const sortSelect = document.getElementById('sortSelect');
+    const resultCount = document.getElementById('resultCount');
+    const clearBtn = document.getElementById('clearFiltersBtn');
+
+    function renderProducts() {
+        grid.innerHTML = "";
+        const term = searchInput.value.toLowerCase();
+        const maxPrice = parseInt(priceRange.value);
+        const cats = Array.from(catInputs).filter(i => i.checked).map(i => i.value);
+
+        let filtered = products.filter(p => {
+            const matchSearch = p.name.toLowerCase().includes(term) || p.category.toLowerCase().includes(term);
+            const matchPrice = p.price <= maxPrice;
+            const matchCat = cats.length === 0 || cats.includes(p.category);
+            return matchSearch && matchPrice && matchCat;
+        });
+
+        if(sortSelect.value === 'low') filtered.sort((a,b) => a.price - b.price);
+        if(sortSelect.value === 'high') filtered.sort((a,b) => b.price - a.price);
+
+        resultCount.innerText = `${filtered.length} Products`;
+        clearBtn.style.display = (term || maxPrice < 2000 || cats.length !== 5) ? "block" : "none";
+        updateCounters(); 
+
+        if(filtered.length === 0) {
+            grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:40px; color:var(--text-light);">No soaps found. Try adjusting filters.</div>`;
+            return;
+        }
+
+        filtered.forEach((p, idx) => {
+            const isFav = favorites.includes(p.id);
+            const badgeHtml = p.badge ? `<span class="badge">${p.badge}</span>` : '';
+            
+            grid.innerHTML += `
+                <div class="product-card" style="animation-delay: ${idx * 0.05}s">
+                    ${badgeHtml}
+                    <button class="fav-btn ${isFav ? 'active' : ''}" onclick="toggleFavorite(${p.id}, this)">
+                        <i class="${isFav ? 'fas' : 'far'} fa-heart"></i>
+                    </button>
+                    <div class="product-img-wrapper">
+                        <img src="${p.image}" class="product-img" alt="${p.name}">
+                        <div class="hover-overlay">
+                            <button class="view-details-btn" onclick="openModal(${p.id})">View Details</button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-name">${p.category}</span>
+                        <h3 class="product-title">${p.name}</h3>
+                        <div class="price-box">₹${p.price}</div>
+                        <div class="qty-wrapper">
+                            <button class="qty-btn" onclick="changeQty(${p.id}, -1)">-</button>
+                            <span class="qty-val" id="qty-${p.id}">1</span>
+                            <button class="qty-btn" onclick="changeQty(${p.id}, 1)">+</button>
+                        </div>
+                        <button class="add-cart-btn" onclick="addToCart(${p.id}, this)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            `;
+        });
+    }
+
+    /* --- 4. LOGIC --- */
+    function updateCounters() {
+        document.getElementById('favCount').innerText = favorites.length;
+        // Calculate total items in cart (sum of quantities)
+        const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+        document.getElementById('cartCount').innerText = totalItems;
+    }
+
+    function toggleFavorite(id, btn) {
+        const index = favorites.indexOf(id);
+        const icon = btn.querySelector('i');
+        if (index === -1) {
+            favorites.push(id);
+            btn.classList.add('active');
+            icon.classList.remove('far'); icon.classList.add('fas');
+            showToast("Added to Favorites", "fas fa-heart", "#ef4444");
+        } else {
+            favorites.splice(index, 1);
+            btn.classList.remove('active');
+            icon.classList.remove('fas'); icon.classList.add('far');
+        }
+        localStorage.setItem('amtrueFavorites', JSON.stringify(favorites));
+        updateCounters();
+    }
+
+    function changeQty(id, change) {
+        const qtyEl = document.getElementById(`qty-${id}`);
+        if(qtyEl) {
+            let currentQty = parseInt(qtyEl.innerText);
+            currentQty += change;
+            if(currentQty < 1) currentQty = 1;
+            qtyEl.innerText = currentQty;
+        }
+    }
+
+    function addToCart(id, btn) {
+        const qtyEl = document.getElementById(`qty-${id}`);
+        const quantity = qtyEl ? parseInt(qtyEl.innerText) : 1;
+        
+        // Check if product already exists in cart
+        const existingItemIndex = cart.findIndex(item => item.id === id);
+        
+        if (existingItemIndex !== -1) {
+            // Update quantity if product exists
+            cart[existingItemIndex].quantity += quantity;
+        } else {
+            // Add new product with quantity
+            cart.push({id: id, quantity: quantity});
+        }
+        
+        localStorage.setItem('amtrueCart', JSON.stringify(cart));
+        
+        if(btn) {
+            btn.classList.add('clicked');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = `<i class="fas fa-check"></i> Added (${quantity})`;
+            setTimeout(() => { 
+                btn.classList.remove('clicked'); 
+                btn.innerHTML = originalText; 
+            }, 1000);
+        }
+        
+        if(qtyEl) qtyEl.innerText = "1";
+        showToast(`Added ${quantity} item(s) to Cart`);
+        updateCounters();
+    }
+
+    function showToast(message, iconClass = "fas fa-check-circle", iconColor = "var(--badge-green)") {
+        const toast = document.getElementById('toast');
+        const msgSpan = document.getElementById('toastMsg');
+        const icon = toast.querySelector('i');
+        msgSpan.innerText = message;
+        icon.className = iconClass;
+        icon.style.color = iconColor;
+        toast.classList.add('show');
+        setTimeout(() => { toast.classList.remove('show'); }, 3000);
+    }
+
+    /* --- 5. MODAL & DRAWERS --- */
+    const modal = document.getElementById('productModal');
+    function openModal(id) {
+        const p = products.find(prod => prod.id === id);
+        if(!p) return;
+        document.getElementById('m-image').src = p.image;
+        document.getElementById('m-category').innerText = p.category;
+        document.getElementById('m-title').innerText = p.name;
+        document.getElementById('m-desc').innerText = p.details.desc;
+        document.getElementById('m-usage').innerText = p.details.usage;
+        document.getElementById('m-price').innerText = `₹${p.price}`;
+        const list = document.getElementById('m-benefits');
+        list.innerHTML = "";
+        p.details.benefits.forEach(b => { list.innerHTML += `<li>${b}</li>`; });
+        const modalBtn = document.getElementById('m-add-btn');
+        modalBtn.onclick = function() { 
+            // Add to cart with quantity 1
+            const existingItemIndex = cart.findIndex(item => item.id === p.id);
+            
+            if (existingItemIndex !== -1) {
+                // Update quantity if product exists
+                cart[existingItemIndex].quantity += 1;
+            } else {
+                // Add new product with quantity
+                cart.push({id: p.id, quantity: 1});
+            }
+            
+            localStorage.setItem('amtrueCart', JSON.stringify(cart));
+            showToast("Added to Cart");
+            updateCounters();
+        };
+        modal.classList.add('active');
+    }
+    function closeModal() { modal.classList.remove('active'); }
+
+    const drawerOverlay = document.getElementById('drawerOverlay');
+    const sideDrawer = document.getElementById('sideDrawer');
+    const drawerTitle = document.getElementById('drawerTitle');
+    const drawerContent = document.getElementById('drawerContent');
+
+    function openDrawer(type) {
+        drawerOverlay.classList.add('open');
+        sideDrawer.classList.add('open');
+        drawerContent.innerHTML = "";
+        const items = type === 'cart' ? cart : favorites;
+        drawerTitle.innerText = type === 'cart' ? "Your Cart" : "Your Favorites";
+
+        if(items.length === 0) {
+            drawerContent.innerHTML = `<p class="empty-msg">Nothing here yet.</p>`;
+            return;
+        }
+
+        if (type === 'cart') {
+            // Display cart items with quantities and total price
+            let totalAmount = 0;
+            
+            items.forEach((item, index) => {
+                const p = products.find(prod => prod.id === item.id);
+                if(p) {
+                    const itemTotal = p.price * item.quantity;
+                    totalAmount += itemTotal;
+                    
+                    drawerContent.innerHTML += `
+                        <div class="d-item">
+                            <img src="${p.image}" class="d-img">
+                            <div class="d-info">
+                                <div class="d-name">${p.name}</div>
+                                <div class="d-price">
+                                    ₹${p.price} × ${item.quantity} = <strong>₹${itemTotal}</strong>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 10px; margin-top: 5px;">
+                                    <button onclick="updateCartQty(${item.id}, -1)" style="background: var(--primary-light); border: none; width: 25px; height: 25px; border-radius: 50%; cursor: pointer;">-</button>
+                                    <span>${item.quantity}</span>
+                                    <button onclick="updateCartQty(${item.id}, 1)" style="background: var(--primary-light); border: none; width: 25px; height: 25px; border-radius: 50%; cursor: pointer;">+</button>
+                                </div>
+                                <div class="d-remove" onclick="removeItem('${type}', ${index})">Remove</div>
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+            
+            // Add total amount at the bottom
+            drawerContent.innerHTML += `
+                <div style="margin-top: 20px; padding: 15px; background: var(--soft-sky-bg); border-radius: 10px;">
+                    <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem; margin-bottom: 15px;">
+                        <span>Total:</span>
+                        <span>₹${totalAmount}</span>
+                    </div>
+                    <button onclick="proceedToCheckout()" style="width: 100%; padding: 12px; background: var(--gradient-sky); color: white; border: none; border-radius: 25px; font-weight: 600; cursor: pointer;">
+                        <i class="fas fa-shopping-bag"></i> Proceed to Checkout
+                    </button>
+                </div>
+            `;
+        } else {
+            // Display favorites (unchanged)
+            items.forEach((itemId, index) => {
+                const p = products.find(prod => prod.id === itemId);
+                if(p) {
+                    drawerContent.innerHTML += `
+                        <div class="d-item">
+                            <img src="${p.image}" class="d-img">
+                            <div class="d-info">
+                                <div class="d-name">${p.name}</div>
+                                <div class="d-price">₹${p.price}</div>
+                                <div class="d-remove" onclick="removeItem('${type}', ${index})">Remove</div>
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+        }
+    }
+
+    function removeItem(type, index) {
+        if(type === 'cart') {
+            cart.splice(index, 1);
+            localStorage.setItem('amtrueCart', JSON.stringify(cart));
+            openDrawer('cart');
+        } else {
+            favorites.splice(index, 1);
+            localStorage.setItem('amtrueFavorites', JSON.stringify(favorites));
+            openDrawer('fav');
+            renderProducts();
+        }
+        updateCounters();
+    }
+
+    function updateCartQty(id, change) {
+        const itemIndex = cart.findIndex(item => item.id === id);
+        if (itemIndex !== -1) {
+            cart[itemIndex].quantity += change;
+            
+            // Remove item if quantity becomes 0 or less
+            if (cart[itemIndex].quantity <= 0) {
+                cart.splice(itemIndex, 1);
+            }
+            
+            localStorage.setItem('amtrueCart', JSON.stringify(cart));
+            openDrawer('cart');
+            updateCounters();
+        }
+    }
+
+    function proceedToCheckout() {
+        if (cart.length === 0) {
+            showToast("Your cart is empty", "fas fa-exclamation-circle", "#ef4444");
+            return;
+        }
+        showToast("Proceeding to checkout...", "fas fa-shopping-bag", "#0EA5E9");
+        // Add your checkout logic here
+        // window.location.href = "checkout.html";
+    }
+
+    function closeDrawer() {
+        drawerOverlay.classList.remove('open');
+        sideDrawer.classList.remove('open');
+    }
+
+    /* --- 6. UTILS --- */
+    function clearAllFilters() {
+        searchInput.value = ""; priceRange.value = 2000; priceLabel.innerText = "₹2000";
+        catInputs.forEach(i => i.checked = true); sortSelect.value = "default";
+        renderProducts();
+    }
+
+    /* --- 7. LISTENERS & INIT --- */
+    searchInput.addEventListener('input', renderProducts);
+    priceRange.addEventListener('input', (e) => { priceLabel.innerText = `₹${e.target.value}`; renderProducts(); });
+    catInputs.forEach(i => i.addEventListener('change', renderProducts));
+    sortSelect.addEventListener('change', renderProducts);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+    // Carousel Logic
+    const sidebarTrack = document.getElementById('sidebarTrack');
+    const topRated = products.slice().sort((a,b) => b.price - a.price).slice(0, 5);
+    topRated.forEach(p => {
+        sidebarTrack.innerHTML += `<div class="sb-slide"><img src="${p.image}" class="sb-img"><h5 style="color:var(--deep-ocean); margin:5px 0;">${p.name}</h5><p style="color:var(--primary-sky); font-weight:bold;">₹${p.price}</p></div>`;
+    });
+    let sbIndex = 0; setInterval(() => { sbIndex = (sbIndex + 1) % topRated.length; sidebarTrack.style.transform = `translateX(-${sbIndex * 100}%)`; }, 3500);
+
+    const feedbackTrack = document.getElementById('feedbackTrack');
+    reviews.forEach(r => {
+        feedbackTrack.innerHTML += `<div class="feedback-item"><div class="feedback-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="feedback-text">"${r.text}"</div><div class="feedback-user">— ${r.name}</div></div>`;
+    });
+    let fbIndex = 0; setInterval(() => { fbIndex = (fbIndex + 1) % reviews.length; feedbackTrack.style.transform = `translateX(-${fbIndex * 100}%)`; }, 4500);
+
+    // Reveal Animation
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('active'); });
+    });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    renderProducts();
+
+    // function includeHTML(id, file) {
+    //     fetch(file).then(res => res.text()).then(data => {
+    //         document.getElementById(id).innerHTML = data;
+    //         // Once header is loaded, highlight active link
+    //         const currentUrl = window.location.pathname.split("/").pop().toLowerCase() || "index.html";
+    //         const links = document.querySelectorAll('.path a');
+    //         links.forEach(link => {
+    //             if(link.getAttribute('href') === currentUrl) {
+    //                 link.style.color = "#0EA5E9";
+    //                 link.style.fontWeight = "700";
+    //             }
+    //         });
+    //     });
+    // }
+    // includeHTML("header", "header.html");
+    // includeHTML("footer", "footer.html");
+
+    // footer animation
+    const server = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, {
+        threshold: 0.1 
+    });
+
+    document.querySelectorAll('[class*="anim-"]').forEach(el => {
+        server.observe(el);
+    });
+    
+    // Mobile menu functionality
+    document.addEventListener("click", function(e) {
+        // Detect click on hamburger (header::after)
+        if (e.target === document.querySelector(".header::after")) {
+            return; // pseudo-element can't be caught directly
+        }
+
+        // Manual detection using header click
+        if (e.target.closest(".header")) {
+            let menu = document.querySelector(".mobile-menu");
+            if (menu.style.display === "flex") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "flex";
+            }
+        }
+    });
+
+    // Add this to your existing JavaScript
+    // Mobile menu toggle function
+    function toggleMobileMenu() {
+        const mobileMenu = document.querySelector('.mobile-menu');
+        if (mobileMenu) {
+            if (mobileMenu.style.display === 'flex') {
+                mobileMenu.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            } else {
+                mobileMenu.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+    }
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(e) {
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const hamburger = document.querySelector('.header');
+        
+        if (mobileMenu && mobileMenu.style.display === 'flex') {
+            if (!e.target.closest('.mobile-menu') && !e.target.closest('.header')) {
+                mobileMenu.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+    });
+
+    // Handle window resize
+    window.addEventListener('resize', function() {
+        const mobileMenu = document.querySelector('.mobile-menu');
+        if (window.innerWidth > 768 && mobileMenu) {
+            mobileMenu.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+    });
+
+    // Initialize on page load
+    window.addEventListener('DOMContentLoaded', function() {
+        // Prevent horizontal scrolling
+        document.body.style.overflowX = 'hidden';
+        
+        // Ensure proper viewport scaling
+        const viewport = document.querySelector('meta[name="viewport"]');
+        if (viewport) {
+            viewport.content = "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no";
+        }
+    });
+
+    // Carousel variables
+let currentFeedbackIndex = 0;
+let autoSlideInterval;
+
+// Initialize feedback carousel
+function initializeFeedbackCarousel() {
+    const feedbackTrack = document.getElementById('feedbackTrack');
+    const feedbackDots = document.getElementById('feedbackDots');
+    
+    // Clear existing content
+    feedbackTrack.innerHTML = '';
+    feedbackDots.innerHTML = '';
+    
+    // Create feedback items and dots
+    reviews.forEach((review, index) => {
+        // Create feedback item
+        const feedbackItem = document.createElement('div');
+        feedbackItem.className = 'feedback-item';
+        feedbackItem.innerHTML = `
+            <div class="feedback-stars">
+                ${'<i class="fas fa-star"></i>'.repeat(5)}
+            </div>
+            <div class="feedback-text">"${review.text}"</div>
+            <div class="feedback-user">— ${review.name}</div>
+        `;
+        feedbackTrack.appendChild(feedbackItem);
+        
+        // Create dot
+        const dot = document.createElement('button');
+        dot.className = `carousel-dot ${index === 0 ? 'active' : ''}`;
+        dot.setAttribute('data-index', index);
+        dot.setAttribute('onclick', `goToFeedback(${index})`);
+        feedbackDots.appendChild(dot);
+    });
+    
+    // Start auto slide
+    startAutoSlide();
+}
+
+// Go to specific slide
+function goToFeedback(index) {
+    const feedbackTrack = document.getElementById('feedbackTrack');
+    const dots = document.querySelectorAll('.carousel-dot');
+    
+    // Update current index
+    currentFeedbackIndex = index;
+    
+    // Move track
+    feedbackTrack.style.transform = `translateX(-${index * 100}%)`;
+    
+    // Update dots
+    dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === index);
+    });
+    
+    // Reset auto slide timer
+    resetAutoSlide();
+}
+
+// Next slide
+function nextFeedback() {
+    const nextIndex = (currentFeedbackIndex + 1) % reviews.length;
+    goToFeedback(nextIndex);
+}
+
+// Previous slide
+function prevFeedback() {
+    const prevIndex = (currentFeedbackIndex - 1 + reviews.length) % reviews.length;
+    goToFeedback(prevIndex);
+}
+
+// Start auto slide
+function startAutoSlide() {
+    autoSlideInterval = setInterval(nextFeedback, 5000); // Change every 5 seconds
+}
+
+// Reset auto slide timer
+function resetAutoSlide() {
+    clearInterval(autoSlideInterval);
+    startAutoSlide();
+}
+
+// Pause auto slide on hover
+function setupCarouselHover() {
+    const feedbackContainer = document.querySelector('.feedback-container');
+    feedbackContainer.addEventListener('mouseenter', () => {
+        clearInterval(autoSlideInterval);
+    });
+    feedbackContainer.addEventListener('mouseleave', () => {
+        startAutoSlide();
+    });
+}
+
+// Touch/swipe support for mobile
+function setupTouchEvents() {
+    const feedbackTrack = document.getElementById('feedbackTrack');
+    let startX = 0;
+    let endX = 0;
+    
+    feedbackTrack.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+    });
+    
+    feedbackTrack.addEventListener('touchend', (e) => {
+        endX = e.changedTouches[0].clientX;
+        handleSwipe();
+    });
+    
+    function handleSwipe() {
+        const threshold = 50;
+        const diff = startX - endX;
+        
+        if (Math.abs(diff) > threshold) {
+            if (diff > 0) {
+                nextFeedback(); // Swipe left
+            } else {
+                prevFeedback(); // Swipe right
+            }
+        }
+    }
+}
+initializeFeedbackCarousel();
+setupCarouselHover();
+setupTouchEvents();
+</script>
+</body>
+</html>
